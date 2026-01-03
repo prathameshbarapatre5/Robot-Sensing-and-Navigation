@@ -1,0 +1,112 @@
+Sensor Data Statistics:
+
+Gyroscope Statistics:
+  X:
+    Mean: -0.0000
+    Median: -0.0000
+    Standard Deviation: 0.0008
+  Y:
+    Mean: 0.0000
+    Median: 0.0000
+    Standard Deviation: 0.0006
+  Z:
+    Mean: -0.0000
+    Median: -0.0000
+    Standard Deviation: 0.0006
+
+Accelerometer Statistics:
+  X:
+    Mean: 0.1726
+    Median: 0.1730
+    Standard Deviation: 0.0122
+  Y:
+    Mean: 0.4681
+    Median: 0.4680
+    Standard Deviation: 0.0123
+  Z:
+    Mean: -9.3880
+    Median: -9.3880
+    Standard Deviation: 0.0189
+
+Magnetometer Statistics:
+  X:
+    Mean: -0.6501
+    Median: -0.6501
+    Standard Deviation: 0.0503
+  Y:
+    Mean: 0.7601
+    Median: 0.7602
+    Standard Deviation: 0.0500
+  Z:
+    Mean: 0.0187
+    Median: 0.0191
+    Standard Deviation: 0.0501
+
+Orientation Statistics:
+  Roll (X):
+    Mean: -0.0498
+    Median: -0.0498
+    Standard Deviation: 0.0002
+  Pitch (Y):
+    Mean: 0.0184
+    Median: 0.0184
+    Standard Deviation: 0.0001
+  Yaw (Z):
+    Mean: 2.2783
+    Median: 2.2789
+    Standard Deviation: 0.0030
+
+Orientation Statistics:
+Roll (X):
+  Mean: -0.0498 rad
+  Median: -0.0498 rad
+  Standard Deviation: 0.0002 rad
+Pitch (Y):
+  Mean: 0.0184 rad
+  Median: 0.0184 rad
+  Standard Deviation: 0.0001 rad
+Yaw (Z):
+  Mean: 2.2783 rad
+  Median: 2.2789 rad
+  Standard Deviation: 0.0030 rad
+
+Distribution fitting for Roll (X):
+  Norm distribution:
+    KS statistic: 0.130269
+    p-value: 0.000000
+    The data does not follow a Norm distribution (p < 0.05)
+  Cauchy distribution:
+    KS statistic: 0.146835
+    p-value: 0.000000
+    The data does not follow a Cauchy distribution (p < 0.05)
+  T distribution:
+    KS statistic: 0.116145
+    p-value: 0.000000
+    The data does not follow a T distribution (p < 0.05)
+
+Distribution fitting for Pitch (Y):
+  Norm distribution:
+    KS statistic: 0.051090
+    p-value: 0.000000
+    The data does not follow a Norm distribution (p < 0.05)
+  Cauchy distribution:
+    KS statistic: 0.077391
+    p-value: 0.000000
+    The data does not follow a Cauchy distribution (p < 0.05)
+  T distribution:
+    KS statistic: 0.061177
+    p-value: 0.000000
+    The data does not follow a T distribution (p < 0.05)
+
+Distribution fitting for Yaw (Z):
+  Norm distribution:
+    KS statistic: 0.118837
+    p-value: 0.000000
+    The data does not follow a Norm distribution (p < 0.05)
+  Cauchy distribution:
+    KS statistic: 0.104738
+    p-value: 0.000000
+    The data does not follow a Cauchy distribution (p < 0.05)
+  T distribution:
+    KS statistic: 0.075639
+    p-value: 0.000000

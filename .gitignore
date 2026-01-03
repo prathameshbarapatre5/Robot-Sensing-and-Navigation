@@ -1,0 +1,34 @@
+# ROS 2 standard ignore
+build/
+install/
+log/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+
+# C++
+*.o
+*.obj
+*.so
+*.dylib
+*.dll
+*.exe
+
+# MATLAB
+*.asv
+*.autosave
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store

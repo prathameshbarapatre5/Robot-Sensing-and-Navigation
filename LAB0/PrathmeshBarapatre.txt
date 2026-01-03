@@ -1,0 +1,2 @@
+I have successfully installed Ubuntu 22.04.
+I am ready to use Git and GitHub.

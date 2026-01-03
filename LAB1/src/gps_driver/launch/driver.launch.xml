@@ -1,0 +1,7 @@
+<launch>
+  <arg name="port" default="/dev/ttyUSB0" description="Serial port for the GPS device"/>
+
+  <node pkg="gps_driver" exec ="driver" name="driver">
+   <param name="port" value="$(arg port)"/>
+  </node>
+</launch>
